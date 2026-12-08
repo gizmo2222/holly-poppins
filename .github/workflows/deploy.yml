@@ -27,12 +27,12 @@ jobs:
           path: theme
 
       # To take a newer GroveMinder, set `ref` to the commit SHA of its release tag
-      # (in groveminder: git rev-parse v1.2.0^{commit}) and push. A tag can be moved; a SHA cannot.
+      # (in groveminder: git rev-parse v1.4.0^{commit}) and push. A tag can be moved; a SHA cannot.
       - name: Checkout GroveMinder at the pinned version
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5
         with:
           repository: gizmo2222/groveminder
-          ref: b8fb94f4caee08c495b8ad7d52f3c0c2faead765  # v1.2.0
+          ref: 8686a45d8387a9c49c5294374d82e457ddf239f4  # v1.4.0
           path: groveminder
 
       - name: Upload via SFTP
