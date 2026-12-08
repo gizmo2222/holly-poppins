@@ -18,9 +18,9 @@ To change how the site looks or works beyond these files (layout, forms, admin p
 Edit `site-config.js`. The GroveMinder README documents the options under [Making a theme](https://github.com/gizmo2222/groveminder#4-making-a-theme). For this site:
 
 - `theme: "coastal"` is Holly's palette: navy `#1B2A4A`, gold `#D4AF37`, cream `#FAF6ED`. To move one colour away from the preset, add a key to `colors`.
-- `themePicker: false` fixes the site on that theme and hides the Appearance section in the admin panel. To let the admin switch between the presets of GroveMinder, remove the line.
+- `themePicker: false` fixes the site on that theme and hides the Appearance section in the admin panel. To let the admin switch between GroveMinder's presets, remove the line.
 - `heroImage: "umbrella.png"` shows the umbrella in the hero. The deploy uploads the file named here. List any other image in `THEME_FILES` in `deploy.yml`.
-- `copy` holds Holly's wording (nav labels "Book Me" / "Ask Holly", form placeholders, the rates intro). Anything that you leave out uses the neutral default of GroveMinder.
+- `copy` holds Holly's wording (nav labels "Book Me" / "Ask Holly", form placeholders, the rates intro). Anything that you leave out uses GroveMinder's neutral default.
 - Keep `projectId` and `siteName` in double quotes, because the PHP endpoints read them from this file.
 
 You manage the services, FAQ, testimonials, contact and payment details in the admin panel (`/admin.html`). Firestore saves them. The defaults in `site-config.js` show only until the admin saves something.
@@ -41,7 +41,7 @@ Then open `http://localhost:8080/` and `http://localhost:8080/admin.html` (add `
 git push
 ```
 
-A push to `main` (or **Run workflow** on the Actions tab) checks out this repo and GroveMinder at the pinned version. Then `tools/deploy.sh` of GroveMinder uploads the pages and PHP of the product, `site-config.js` of this repo and `umbrella.png` to hollypoppins.com over SFTP.
+A push to `main` (or **Run workflow** on the Actions tab) checks out this repo and GroveMinder at the pinned version. Then `tools/deploy.sh` of GroveMinder uploads the product's pages and PHP, `site-config.js` of this repo and `umbrella.png` to hollypoppins.com over SFTP.
 
 GitHub secrets on this repo:
 
