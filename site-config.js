@@ -52,6 +52,7 @@ const SITE_CONFIG = {
         ratesIntro:             "Rates vary depending on the service, the number of children, hours, and any special requirements. I prefer to discuss pricing personally so I can give you an accurate, fair quote tailored to your situation.",
         rateDetailsPlaceholder: "Number of children, typical hours per week, any special considerations...",
         rateNotesExample:       "+$10 for 2+ kids",
+        replyWindow:            "within two days",
     },
 
     // ── Default content ───────────────────────────────────────────────────────
